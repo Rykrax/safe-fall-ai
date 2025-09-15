@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeFall AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Noto Serif", serif;
+            color: #333;
+            background-color: #f8faf9;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar .nav-link {
+            font-weight: 600;
+            color: #007acc;
+        }
+
+        .navbar .nav-link:hover {
+            color: #2ca24c;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #007acc, #2ca24c);
+            color: white;
+            padding: 150px 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .hero .btn {
+            background-color: #fff;
+            color: #007acc;
+            font-weight: bold;
+        }
+
+        .hero .btn:hover {
+            background-color: #2ca24c;
+            color: #fff;
+        }
+
+        .section-light {
+            background-color: #f8faf9;
+            padding: 80px 0;
+        }
+
+        .section-dark {
+            background-color: #fff;
+            padding: 80px 0;
+        }
+
+        .card h5 {
+            color: #007acc;
+        }
+
+        .card {
+            border: 1px solid #2ca24c;
+        }
+
+        .footer {
+            background: linear-gradient(to right, #007acc, #2ca24c);
+            color: white;
+            padding: 80px 0;
+        }
+
+        .footer h3 {
+            margin-bottom: 30px;
+        }
+
+        .pipeline-img {
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="font-size: 2.2rem;"><img src="img/logo_v11.png" alt="Logo"
+                    style="height: 80px;">
+                <span>Safe<span style="color: #007acc;">Fall</span></span>
+                <span style="color: #2ca24c;">AI</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" style="font-size: 0.9rem;">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gioithieu">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#loiich">Lợi ích</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pipeline">Pipeline AI</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lienhe">Liên hệ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="hero" class="hero text-start">
+        <div class="container">
+            <h1>Giải pháp an toàn té ngã<br>An tâm cho từng bước đi</h1>
+            <p class="lead mt-3">An tâm mọi khoảnh khắc – bảo vệ từng bước chân</p>
+            <a href="#gioithieu" class="btn btn-lg mt-4">TÌM HIỂU NGAY</a>
+        </div>
+    </header>
+
+    <!-- Section 1: Giới thiệu -->
+    <section id="gioithieu" class="section-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Giới thiệu SafeFall AI</h2>
+                    <p>SafeFall AI là hệ thống giám sát không đeo, ứng dụng trí tuệ nhân tạo để nhận diện té ngã trong
+                        thời gian thực.</p>
+                    <p>Camera thông minh kết hợp công nghệ thị giác máy tính (PoseFormer, LSTM, YOLOv11-Pose) để phân
+                        tích
+                        chuyển động và phát hiện té ngã chính xác.</p>
+                    <p>Dữ liệu được xử lý dưới dạng keypoint để đảm bảo quyền riêng tư, đồng thời gửi cảnh báo tức thì
+                        đến
+                        người thân hoặc cơ sở y tế.</p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="img/ai_monitor.png" alt="Sản phẩm" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pipeline AI -->
+    <section id="pipeline" class="section-dark">
+        <div class="container text-center">
+            <h2>Pipeline công nghệ SafeFall AI</h2>
+            <p class="mb-5">Từ Camera → Xử lý AI → Nhận diện té ngã → Cảnh báo đa kênh → Ứng dụng di động & Dashboard.
+            </p>
+            <img src="img/pipeline.png" alt="Pipeline AI" class="pipeline-img" style="height: 200px">
+        </div>
+    </section>
+
+    <!-- Section 2: Lợi ích & Tính năng -->
+    <section id="loiich" class="section-light">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4 benefit-cta text-center">
+                    <h2>Lợi ích & Tính năng</h2>
+                    <a href="#lienhe" class="btn mt-4 mb-4 mx-auto d-block"
+                        style="background:#007acc;color:#fff;max-width:250px;margin-left:10px;margin-right:10px;">
+                        ĐĂNG KÝ NGAY
+                    </a>
+                </div>
+
+                <div class="col-md-8">
+                    <div class="row g-4">
+                        <div class="col-md-4 text-center">
+                            <img src="img/report.png" class="img-fluid mb-3 rounded shadow" style="height: 270px !important;">
+                            <h5>Cảnh báo tức thì</h5>
+                            <p>Thông báo đa kênh (app, SMS, cuộc gọi) chỉ trong vài giây sau khi té ngã.</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <img src="img/dashboard.png" class="img-fluid mb-3 rounded shadow" style="height: 270px !important;">
+                            <h5>Theo dõi & Báo cáo</h5>
+                            <p>Lưu trữ nhật ký, xuất báo cáo cho gia đình và bác sĩ theo dõi sức khỏe.</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <img src="img/private.png" class="img-fluid mb-3 rounded shadow" style="height: 270px !important;">
+                            <h5>Bảo vệ riêng tư</h5>
+                            <p>Xử lý dữ liệu dưới dạng keypoint, đảm bảo không lộ hình ảnh cá nhân.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card benefits -->
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Không cần thiết bị đeo</h5>
+                            <p class="card-text">Hệ thống AI camera giám sát 24/7, tiện lợi và thoải mái cho người cao
+                                tuổi.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Công nghệ AI tiên tiến</h5>
+                            <p class="card-text">Kết hợp PoseFormer, LSTM và YOLOv11-Pose để nâng cao độ chính xác.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Dễ dàng triển khai</h5>
+                            <p class="card-text">Lắp đặt camera đơn giản, tích hợp sẵn ứng dụng di động và dashboard
+                                web.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">An tâm tuyệt đối</h5>
+                            <p class="card-text">Gia đình và cơ sở y tế luôn nhận được cảnh báo kịp thời, giảm rủi ro.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="lienhe" class="footer">
+        <div class="container">
+            <h3>Liên hệ để được tư vấn</h3>
+            <p class="mb-4">SafeFall AI – Đồng hành bảo vệ sức khỏe và sự an toàn cho người thân của bạn.</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <h6>Địa chỉ</h6>
+                    <p>96 Định Công, Hoàng Mai, Hà Nội</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Email</h6>
+                    <p>support@safefall.ai</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Hotline</h6>
+                    <p>086 357 5678</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
